@@ -1,0 +1,68 @@
+{
+  "entryAssembly": "PGDevOpsTips.Web",
+  "resources": {
+    "hash": "sha256-gp6Z4rB/4pNUncwR21WFo3v01CgYWvpgZX+hxzRiQi8=",
+    "runtime": {
+      "dotnet.js": "sha256-pu7MO47B6So4jcW6iY2UI11lBZYz2EQnJKiYNsOpNJg=",
+      "dotnet.timezones.blat": "sha256-vrFYQt55a4tGoDGoyRfjjGa1nSecx646RK78iTzPWCM=",
+      "dotnet.wasm": "sha256-tISvy4xFegogfGkIyyz9o/8bI+dPsrbp0/DIdANcHBI=",
+      "icudt_CJK.dat": "sha256-WPyI4hWDPnOw62Nr27FkzGjdbucZnQD+Ph+GOPhAedw=",
+      "icudt_EFIGS.dat": "sha256-4RwaPx87Z4dvn77ie/ro3/QzyS+/gGmO3Y/0CSAXw4k=",
+      "icudt_no_CJK.dat": "sha256-OxylFgLJlFqixsj+nLxYVsv5iZLvfIKMpLf9hrWaChA="
+    },
+    "coreAssembly": {},
+    "assembly": {
+      "Microsoft.AspNetCore.Components.Web.dll": "sha256-dHVNqmdJUKNalDb+31Gsr2/QpC7j6BcphMan02/+XJc=",
+      "Microsoft.AspNetCore.Components.WebAssembly.dll": "sha256-u2MXlGcX3Wy9RkilREMLLkjr90c5Y9byNRX8YDxz0aQ=",
+      "Microsoft.AspNetCore.Components.dll": "sha256-wazOIjOee2w0Ps0n/gfWVKh0CfFUXIXc27eh5DIUh7E=",
+      "Microsoft.Extensions.Configuration.Abstractions.dll": "sha256-JvmFt2aAGIlwTFT8L8wBQIWCPoeRC8TMobhquJgYPYw=",
+      "Microsoft.Extensions.Configuration.Json.dll": "sha256-nUlRnxCOIWa5VLPstvIRvzinQ+wICKWgt3dGDQlvQwQ=",
+      "Microsoft.Extensions.Configuration.dll": "sha256-av55cVVs1jWXea71EPOsuPsbX5jKuIkgf4LAQLHNznc=",
+      "Microsoft.Extensions.DependencyInjection.Abstractions.dll": "sha256-mx+O7Ng1rJC1ccWcM1tfR1iCRvxZeSXtBcDzKNH/FB8=",
+      "Microsoft.Extensions.DependencyInjection.dll": "sha256-hG/ShfsdQ0vOl6SFEpF25dgV62hLBLVJFxxfrFcaKXQ=",
+      "Microsoft.Extensions.Http.dll": "sha256-n+6gOrAZGchIP/N27pmntfy10YbI6rUpDU7VCbd48GU=",
+      "Microsoft.Extensions.Logging.Abstractions.dll": "sha256-UnKYnOWbasicJsMTI/pr0rIt6WI49gwBR9v7Wbf3qEI=",
+      "Microsoft.Extensions.Logging.dll": "sha256-gmZDBtWR9ouCI9Ksq4zexzbI29TaJ25IKAQR+cIN7U0=",
+      "Microsoft.Extensions.Options.dll": "sha256-Zxe/sGGxohmDEMh4DDFS7wLn2JmVvrrEA/TMEg6O2Mk=",
+      "Microsoft.Extensions.Primitives.dll": "sha256-VUPREtCCA8mnYUT6KUVlUN6UaPdgcBDFiqnMhiO3caM=",
+      "Microsoft.JSInterop.WebAssembly.dll": "sha256-xOD/H6JjgpGpuN5q8HYGob7AGt6LaAy2CsRxjBnnwYk=",
+      "Microsoft.JSInterop.dll": "sha256-EBD0SgkcQAOGA4hnHojrSOGJWpTPSJccu9w/8JK/pF4=",
+      "PGDevOpsTips.Domain.dll": "sha256-cUOQoshZaaEx63+LlMgrUrEiHE3G1y5Ntv7Z0thMz5o=",
+      "PGDevOpsTips.Web.dll": "sha256-Q3if864Em16c9W09EbRH72YjSyZhQ0XbOfCc4KoT2Eg=",
+      "System.Collections.Concurrent.dll": "sha256-3beu9aBu5z1liydFh+1LmEcyoc1xdEiEjc+cPofs9d4=",
+      "System.Collections.dll": "sha256-G9gDoRHVq2hho1UdvKwRse1UPTgqVXGGWisfY2FZI9w=",
+      "System.ComponentModel.dll": "sha256-dvbPo00eH/5dUvhVdE5ZeM6fSghPuqrJXBfMzIcBzYE=",
+      "System.Diagnostics.DiagnosticSource.dll": "sha256-thEVX9bCWnr1KedlYJrC+PKZGHW/gohs/hkqC/OOo14=",
+      "System.Linq.Expressions.dll": "sha256-MogOefPS7t9mvbly5Q7t18Z1SjocU3AqZlaW956BoxM=",
+      "System.Linq.dll": "sha256-+4uKpivhrT4nChZmuIC/JCG18MAKELRQMRj1CaYctfw=",
+      "System.Memory.dll": "sha256-Uw2tV//gSErjr/6rAsKH4NXy7ImjeeRuoJhiLlWV/bY=",
+      "System.Net.Http.dll": "sha256-5OXDeuc0hD9FptcCLbYipC7kUBylKlJ7mmjJp+hiD80=",
+      "System.Net.Primitives.dll": "sha256-AwwlMh+Qu61SX3l0U4sb+uS/vliWK84CBSTKz2zNy2I=",
+      "System.ObjectModel.dll": "sha256-Y0tM4LBSRpA9KgH1RNiy2H/M4IjWbpV6DMDYkIAUqX8=",
+      "System.Private.CoreLib.dll": "sha256-5l+iKxtRL/ExDvtUf7+VC/I3wF7dRAjr2J7uDRn4B2U=",
+      "System.Private.Runtime.InteropServices.JavaScript.dll": "sha256-HyFb4TO7B6r15R1MKuRs4YOMQoBltNWgIdjja+XzNHc=",
+      "System.Private.Uri.dll": "sha256-v9A/I7orAqo2wGyQkZE8IuxLq+hzZcVSkGdplj2vKwg=",
+      "System.Runtime.CompilerServices.Unsafe.dll": "sha256-aHNNY9lmi4QyA2aJ6qlbJIsDQZbmJI+jIR3kcAS4Qiw=",
+      "System.Runtime.dll": "sha256-MQ+65E60YtKBN8i0+pSZzgKK58WOuQb/Ys5MI/2H/Ao=",
+      "System.Text.Encodings.Web.dll": "sha256-ATin6ZzR+DVMHVfvjOschivJP/vyRTHSvome575MYc4=",
+      "System.Text.Json.dll": "sha256-KakF3NU2TbwVmlzJn7Vt0AeytCIEnf+ULYUeM6Y3Qyc="
+    },
+    "runtimeAssets": {
+      "dotnet.wasm": {
+        "hash": "sha256-",
+        "behavior": "dotnetwasm"
+      }
+    }
+  },
+  "cacheBootResources": true,
+  "debugBuild": false,
+  "debugLevel": 0,
+  "config": [
+    "appsettings.Development.json",
+    "appsettings.json"
+  ],
+  "icuDataMode": 0,
+  "extensions": {
+    "blazor": {}
+  }
+}
