@@ -1,0 +1,18 @@
+title: PGDevOpsTips
+description: DevOps, software engineering and technology.
+
+url: https://www.pgdevopstips.co.uk
+
+markdown: kramdown
+
+collections:
+  articles:
+    output: true
+    permalink: /article/:title/
+
+defaults:
+  - scope:
+      path: ""
+      type: articles
+    values:
+      layout: article
